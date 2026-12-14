@@ -520,7 +520,6 @@ Studio:
 - `ui/app/src/components/FormsEngine/dataSourceHooks/*`
 - `ui/app/src/components/ContentTypeManagement/components/EditTypeView.tsx`
 - `ui/app/src/components/ContentTypeManagement/proposal.xml`
-- `static-assets/components/cstudio-common/common-api.js` — shared `Module` protocol
 - Legacy FE/TB sources (removed in [#9197](https://github.com/craftersoftware/craftercms/issues/9197)): explained in [Appendix A](type-builder-forms-engine.md#appendix-a--legacy-fe1tb1-reference-historical-removed-in-9197) of the main doc (see also its §2 / §5.2 / §5.3). The last commit that still had the files is [`4a6b57d9`](https://github.com/craftersoftware/craftercms/tree/4a6b57d91ff816d7d7d731c70a87266e93dc06d3/studio-ui/static-assets/components) (`forms-engine.js`, `content-types.js`, `cstudio-forms/{controls,data-sources}/*`)
 
 Examples:
